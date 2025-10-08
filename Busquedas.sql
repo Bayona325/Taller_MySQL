@@ -11,7 +11,7 @@ WHERE precio > 100000;
 
 SELECT u.nombre, e.puesto, e.salario
 FROM empleados e
-JOIN usuarios u ON e.usuario_id = u.usuario_id
+INNER JOIN usuarios u ON e.usuario_id = u.usuario_id
 WHERE e.salario > 2500000;
 
 SELECT nombre
